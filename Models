@@ -1,0 +1,39 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace LHPets.Models
+{
+    public class Cliente
+    {
+        public int Id { get; set; }
+
+        [Required]
+        public string Nome { get; set; } = string.Empty;
+
+        [Required]
+        public string Cpf { get; set; } = string.Empty;
+
+        [Required]
+        [EmailAddress]
+        public string Email { get; set; } = string.Empty;
+    }
+}
+using System.ComponentModel.DataAnnotations;
+
+namespace LHPets.Models
+{
+    public class Pet
+    {
+        public int Id { get; set; }
+
+        [Required]
+        public string Nome { get; set; } = string.Empty;
+
+        [Required]
+        public string Especie { get; set; } = string.Empty;
+
+        [Required]
+        public string Raca { get; set; } = string.Empty;
+
+        public int ClienteId { get; set; }
+    }
+}
